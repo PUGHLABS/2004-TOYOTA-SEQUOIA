@@ -1,6 +1,6 @@
 # 2004 Toyota Sequoia — Service Dashboard
 
-A self-contained local web dashboard that consolidates the complete service history for a 2004 Toyota Sequoia 4X4 Limited. Built from 53 scanned dealer invoices and cross-referenced against the Toyota factory maintenance schedule.
+A self-contained local web dashboard that consolidates the complete service history for a 2004 Toyota Sequoia 4X4 Limited. Built from 56 scanned dealer invoice pages and cross-referenced against the Toyota factory maintenance schedule.
 
 ## Live Site
 **[https://pughlabs.github.io/2004-TOYOTA-SEQUOIA/](https://pughlabs.github.io/2004-TOYOTA-SEQUOIA/)**
@@ -15,7 +15,7 @@ A self-contained local web dashboard that consolidates the complete service hist
 | **Transmission** | 4-speed automatic A750F (4WD) |
 | **Color** | Phantom Gray Pearl |
 | **VIN** | 5TDBT48A14S230766 |
-| **Current Mileage** | 173,986 mi |
+| **Current Mileage** | 174,164 mi |
 
 ---
 
@@ -25,7 +25,7 @@ A self-contained local web dashboard that consolidates the complete service hist
 - **Dark / Light mode toggle** — dark default (`#002451` navy + `#ff7900` orange accent)
 - **Priority-coded recommended work** — Safety (red), Longevity (yellow), Factory Overdue (purple), Maintenance (green)
 - **Factory maintenance tracker** — every interval cross-referenced against completed services, with Overdue / Due Soon / Upcoming / Done status badges
-- **Complete service history** — 19 entries from 2020 through the ~171,100 mi DIY work in 2026, with exact mileage, invoice numbers, shop names, line items, and totals
+- **Complete service history** — 20 entries from 2020 through the Dec 2026 front wheel bearing replacement, with exact mileage, invoice numbers, shop names, line items, and totals
 - **Quoted remaining work** — all outstanding items include actual dealer quotes with source invoice references
 - **Glam Shots tab** — photo gallery with lightbox and video, loaded only when the tab is opened
 - **No dependencies** — single `index.html` + `styles.css`, no frameworks, no build step, works offline
@@ -34,7 +34,7 @@ A self-contained local web dashboard that consolidates the complete service hist
 
 ## Data Sources
 
-- **53 scanned JPG images** of dealer service invoices (`sequoia invoice pics/`)
+- **56 scanned JPG images** of dealer service invoices (`sequoia invoice pics/`)
 - **Toyota factory maintenance schedule PDF** (`factory maintenance schedule.pdf`)
 - All data verified directly from invoice images — no estimates or assumptions
 
@@ -45,7 +45,7 @@ A self-contained local web dashboard that consolidates the complete service hist
 | Category | Amount |
 |---|---|
 | Purchase price | $10,000 |
-| Total documented service spend | ~$10,363 |
+| Total documented service spend | ~$12,142 |
 | Estimated remaining work | ~$5,505–5,665 |
 
 ### Top Outstanding Items
